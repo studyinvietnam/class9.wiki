@@ -16,4 +16,4 @@
 ![](https://dl.dropboxusercontent.com/s/4324nad743zbk1f/186525645_116215110622838_4067518619962620708_n.jpg?dl=0)
 ![](https://dl.dropboxusercontent.com/s/wr7n4hbbdtff7tw/187507704_116214677289548_5575844711381492781_n.jpg?dl=0)
 ![](https://dl.dropboxusercontent.com/s/kz03wa67po9vlew/188482717_116214043956278_5005287804239767922_n.jpg?dl=0)
-![](https://lh3.googleusercontent.com/pw/ACtC-3fFglNhHMHXIVR3AVZ4wZXZP8PXD90lES9b611gLqzZu06o6o0PRtFZCIlO6AYFAmsH2Re360GVOCtSLnX_Ps7UdHemFhXik1mzItDfe8q71iq6et1tex-3GuWfxRAayA2cDkf-PSktDED_dfL_mf18=w465-h657-no)
+![](https://pbs.twimg.com/media/E2JfuovVUAASdLX?format=jpg&name=4096x4096)
